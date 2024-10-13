@@ -28,7 +28,7 @@ PRODUCT_PACKAGES += \
 ## Netflix
 PRODUCT_PACKAGES += \
     NetflixConfig \
-    NetflixConfigOverlay
+    BeastNetflixConfigOverlay
 
 ## Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
