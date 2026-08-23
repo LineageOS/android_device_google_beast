@@ -9,11 +9,21 @@ DEVICE_PATH := device/google/beast
 TARGET_BOOTLOADER_BOARD_NAME := Beast
 
 ## DTB
-TARGET_DTB_NAME := gxl_sei210_2g
+TARGET_DTB_NAME := gxl_s905x_beast
+TARGET_DTBO_NAME := android_overlay_dt
+BOARD_KERNEL_SEPARATED_DTBO := true
 
-## Kernel modules
-TARGET_KERNEL_EXT_MODULES := \
-    rtl8822bs:kbuild
+## Kernel
+TARGET_KERNEL_PLATFORM_TARGET := beast
+TARGET_KERNEL_SOURCE := vendor/google/beast-build
+
+## Kernel Modules
+BOOT_KERNEL_MODULES := $(strip $(shell cat $(DEVICE_PATH)/vendor_boot.modules.load))
+RECOVERY_KERNEL_MODULES := $(BOOT_KERNEL_MODULES)
+
+BOARD_RECOVERY_KERNEL_MODULES_LOAD := $(BOOT_KERNEL_MODULES)
+BOARD_VENDOR_KERNEL_MODULES_LOAD := $(strip $(shell cat $(DEVICE_PATH)/vendor_dlkm.modules.load))
+BOARD_VENDOR_RAMDISK_KERNEL_MODULES_LOAD := $(BOOT_KERNEL_MODULES)
 
 ## Partitions
 BOARD_SYSTEMIMAGE_PARTITION_SIZE := 1342177280
@@ -32,9 +42,6 @@ WIFI_DRIVER_SOCKET_IFACE := wlan0
 
 ## Include the common tree BoardConfig makefile
 include device/amlogic/gx-common/BoardConfigCommon.mk
-
-## Kernel - Appends to gx-common configs
-TARGET_KERNEL_CONFIG += beast.config
 
 ## Include the proprietary BoardConfig makefile
 include vendor/google/beast/BoardConfigVendor.mk
