@@ -26,4 +26,4 @@ ro.vendor.nrdp.modelgroup=deadpool
 ro.soc.model=AMLS905X
 
 ## Wi-Fi
-vendor.bcm_wifi=rtl
+vendor.wifi_name=rtl
