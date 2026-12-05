@@ -2,6 +2,7 @@
 ## are from adt2-user 9 PTT5.190307.001 5360859 dev-keys.
 
 ## DRM
+vendor/lib/libamavutils.so
 vendor/lib/liboemcrypto.so
 vendor/lib/libsecmem.so
 
