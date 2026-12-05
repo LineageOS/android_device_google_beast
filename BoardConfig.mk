@@ -9,7 +9,7 @@ DEVICE_PATH := device/google/beast
 TARGET_BOOTLOADER_BOARD_NAME := Beast
 
 ## DTB
-TARGET_DTB_NAME := gxl_sei210_2g
+TARGET_DTB_NAME := gxl_s905x_beast
 TARGET_DTBO_NAME := android_overlay_dt
 BOARD_KERNEL_SEPARATED_DTBO := true
 
