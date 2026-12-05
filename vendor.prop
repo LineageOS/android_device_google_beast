@@ -1,3 +1,6 @@
+## Attestation
+ro.product.device_for_attestation=adt2
+
 ## Bluetooth
 bluetooth.device.default_name=ADT-2
 bluetooth.profile.a2dp.sink.enabled=false
