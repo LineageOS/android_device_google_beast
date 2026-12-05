@@ -8,6 +8,10 @@
     "target_path": "kernel/platform/kernel-5.15/vendor/google/beast-build"
   },
   {
+    "repository": "android_kernel_amlogic_realtek-drivers_8822bs",
+    "target_path": "kernel/platform/kernel-5.15/vendor/amlogic/realtek-drivers/8822bs"
+  },
+  {
     "repository": "android_hardware_realtek",
     "target_path": "hardware/realtek"
   }
