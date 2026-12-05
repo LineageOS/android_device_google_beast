@@ -64,5 +64,7 @@ amlogic-snd-codec-dummy.ko
 amlogic-snd-soc.ko
 amlogic-snd-codec-t9015.ko
 amlogic-snd-codec-ad82128.ko
+amlogic-snd-aiu.ko
+amlogic-snd-gx-card.ko
 cfg80211.ko
 mac80211.ko
