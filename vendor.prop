@@ -23,7 +23,7 @@ ro.vendor.nrdp.audio.mixer.buffersize=1024
 ro.vendor.nrdp.modelgroup=deadpool
 
 ## Recovery
-ro.minui.blacklist_input_devices=cec_input
+ro.minui.blacklist_input_devices=cec_input,ir_keypad_common,ir_keypad0_0,ir_keypad0_1
 
 ## SOC
 ro.soc.model=AMLS905X
