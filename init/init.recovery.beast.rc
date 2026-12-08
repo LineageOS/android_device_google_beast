@@ -3,7 +3,8 @@
 ## SPDX-License-Identifier: Apache-2.0
 ##
 
-service systemcontrol /system/bin/systemcontrol_static /system/etc/mesondisplay.cfg
-    disabled
-    seclabel u:r:recovery:s0
-    override
+# systemcontrol hands the display over from the u-boot logo layer to
+# fb0. Keep it in 1080p: when it picks a 4K mode it flips between that
+# and the u-boot mode and leaves the OSD scaler set for the other one.
+on init
+    setprop ro.vendor.platform.support.4k false
