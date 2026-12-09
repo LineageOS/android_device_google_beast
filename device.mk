@@ -7,11 +7,6 @@
 BOARD_HAVE_BLUETOOTH_RTK_TV := true
 include hardware/realtek/rtkbt/rtkbt.mk
 
-## DRM
-PRODUCT_PACKAGES += \
-    liboemcrypto_shim \
-    libsecmem_shim
-
 ## Init
 PRODUCT_PACKAGES += \
     init.amlogic.wifi_buildin.rc \
@@ -27,8 +22,7 @@ PRODUCT_PACKAGES += \
 
 ## Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH) \
-    device/amlogic/gx-common/compat/drm
+    $(LOCAL_PATH)
 
 ## Wi-Fi
 include hardware/realtek/wlan/wlan.mk

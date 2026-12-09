@@ -15,15 +15,12 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
-    'device/amlogic/gx-common/compat/drm',
     'vendor/amlogic/gx-common',
 ]
 
 blob_fixups: blob_fixups_user_type = {
     'vendor/etc/init/tee-supplicant.rc': blob_fixup()
-        .regex_replace('/vendor/lib/', '/vendor/lib/modules/'),
-    'vendor/lib/libsecmem.so': blob_fixup()
-        .add_needed('libsecmem_shim.so'),
+        .regex_replace('/vendor/lib/', '/vendor/lib/modules/')
 }  # fmt: skip
 
 module = ExtractUtilsModule(

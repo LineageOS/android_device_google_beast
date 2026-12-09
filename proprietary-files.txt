@@ -3,7 +3,7 @@
 
 ## DRM
 vendor/lib/libamavutils.so
-vendor/lib/liboemcrypto.so:vendor/lib/liboemcrypto_vendor.so;FIX_SONAME
+vendor/lib/liboemcrypto.so
 vendor/lib/libsecmem.so
 
 ## Droidlogic
