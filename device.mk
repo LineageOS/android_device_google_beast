@@ -25,7 +25,6 @@ PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
 ## Wi-Fi
-TARGET_HAVE_WIFIHAL := false
 include hardware/realtek/wlan/wlan.mk
 
 ## Inherit from the common tree product makefile
