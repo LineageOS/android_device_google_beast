@@ -7,11 +7,6 @@
 BOARD_HAVE_BLUETOOTH_RTK_TV := true
 include hardware/realtek/rtkbt/rtkbt.mk
 
-## GMS
-ifeq ($(WITH_GMS),true)
-GMS_MAKEFILE=gms_minimal.mk
-endif
-
 ## Init
 PRODUCT_PACKAGES += \
     init.amlogic.wifi_buildin.rc \
