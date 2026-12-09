@@ -1,11 +1,6 @@
 ## All blobs from this list, unless pinned and noted as otherwise,
 ## are from adt2-user 9 PTT5.190307.001 5360859 dev-keys.
 
-## DRM
-vendor/lib/libamavutils.so
-vendor/lib/liboemcrypto.so
-vendor/lib/libsecmem.so
-
 ## Droidlogic
 vendor/etc/permissions/droidlogic.software.core.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
