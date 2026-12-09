@@ -12,6 +12,10 @@ vendor/etc/permissions/droidlogic.software.netflix.xml
 vendor/framework/droidlogic.jar
 vendor/priv-app/droidlogic-res/droidlogic-res.apk
 
+## Netflix - from sti6130d350-user 14 UKG3.240613.001 20250327 release-keys
+product/etc/permissions/nrdp.xml|2ba275df330d747e84b3b370e0da0d7f74bb1a4e
+product/etc/sysconfig/netflix.xml|a63698bfa31a9261eb329d0fbbc975faaff37b68
+
 ## Playready - adt3-user 13 TTT1.230205.001 9565391 release-keys
 vendor/bin/hw/android.hardware.drm@1.4-service.playready|f476423c9f45cf46a92dd5a8e4d6591525043af8
 vendor/etc/drm/playready/bgroupcert.dat|da39a3ee5e6b4b0d3255bfef95601890afd80709
