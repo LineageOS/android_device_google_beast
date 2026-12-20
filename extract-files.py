@@ -15,6 +15,7 @@ from extract_utils.main import (
 )
 
 namespace_imports = [
+    'hardware/amlogic',
     'vendor/amlogic/gx-common',
 ]
 
