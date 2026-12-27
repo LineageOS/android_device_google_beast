@@ -20,6 +20,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.1-service
 
+## OP-TEE
+$(call soong_config_set_bool,amlogic_libteec,legacy_dprintf,true)
+
 ## Soong Namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
