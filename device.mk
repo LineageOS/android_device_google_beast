@@ -7,6 +7,9 @@
 BOARD_HAVE_BLUETOOTH_RTK_TV := true
 include hardware/realtek/rtkbt/rtkbt.mk
 
+## Gatekeeper
+TARGET_SHIPS_GATEKEEPER_TA := false
+
 ## Init
 PRODUCT_PACKAGES += \
     init.amlogic.wifi_buildin.rc \
