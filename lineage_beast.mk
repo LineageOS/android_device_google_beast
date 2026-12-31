@@ -18,6 +18,7 @@ $(call inherit-product, $(LOCAL_PATH)/device.mk)
 ## Device identifier. This must come after all inclusions
 PRODUCT_BRAND := Google
 PRODUCT_DEVICE := beast
+PRODUCT_DEVICE_FOR_ATTESTATION := adt2
 PRODUCT_GMS_CLIENTID_BASE := android-beast-tv
 PRODUCT_MANUFACTURER := SEI Robotics
 PRODUCT_MODEL := ADT-2
